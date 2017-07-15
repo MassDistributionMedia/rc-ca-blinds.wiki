@@ -1,4 +1,5 @@
 ### Welcome to the rc-ca-blinds wiki!
+###### Here you'll find little dev notes for CBC Ecomm.
 
 _ _ _
 
